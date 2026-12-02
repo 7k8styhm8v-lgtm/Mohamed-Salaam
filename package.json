@@ -1,0 +1,13 @@
+{
+  "name": "lowest-wins",
+  "version": "1.0.0",
+  "description": "Lowest Wins card game for 2 to 6 players, online with friends",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
